@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+    <nav class="navbar">
+        <div class="logo">Chennakesavulu Gajula</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="theme-toggle">🌙</button>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1>Hi, I'm <span>Chennakesavulu Gajula</span></h1>
+        <h2>Python Programmer | Front-End Developer</h2>
+        <p>I build clean, modern, and user-friendly websites that help brands grow and stand out online.</p>
+        <div class="hero-buttons">
+            <a href="#projects" class="btn-primary">View My Work</a>
+            <a href="#contact" class="btn-secondary">Contact Me</a>
+        </div>
+    </div>
+    <div class="hero-image">
+        <img src="p4.jpg" alt="Your Photo">
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="about">
+    <div class="container">
+        <h2>About Me</h2>
+        <p>Hello! I'm <strong>Chennakesavulu Gajula</strong>, a passionate web developer who loves creating clean and user-friendly websites. My focus is on building responsive designs and smooth user experiences.</p>
+    </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="skills">
+    <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <div class="skill">Python</div>
+            <div class="skill">Java</div>
+            <div class="skill">SQL</div>
+            <div class="skill">DSA Basics</div>
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Django</div>
+            
+        </div>
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="projects">
+  <div class="container">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>Rice Marketing System</h3>
+        <p>Built Website with HTML CSS JavaScript.</p>
+        <a href="#">View Project</a>
+      </div>
+      <div class="project-card">
+        <h3>Book Recommendation System</h3>
+        <p>Collaborative filtering system using Python and machine learning.</p>
+        <a href="#">View Project</a>
+      </div>
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>A responsive personal portfolio built with HTML, CSS, and JavaScript.</p>
+        <a href="#">View Project</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="education" class="education">
+  <div class="container">
+    <h2>Education</h2>
+    <div class="education-list">
+      <div class="education-item">
+        <h3>Bachelor of Technology in Computer Science and Engineering</h3>
+        <p><strong>Narasaraopeta Engineering College,Narasaraopeta</strong> | 2020-2024</p>
+        <p>Graduated with First Class. Focus on Software Engineering, Algorithms, and Web Development.</p>
+      </div>
+      <div class="education-item">
+        <h3>Intermediate(10+2) </h3>
+        <p><strong>Sri Chaitanya Jr College,Guntur</strong> | 2018-2020</p>
+        <p>Completed with distinction in Maths and Science stream.</p>
+      </div>
+      <div class="education-item">
+        <h3>School of Secondry Education</h3>
+        <p><strong>ZPHS Marrivemula</strong> | 2017-2018</p>
+        <p>Completed with distinction </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="experience">
+  <div class="container">
+    <h2>Experience</h2>
+    <div class="experience-list">
+      
+      <div class="experience-item">
+        <h3>AI&ML intern</h3>
+        <p><strong>APSCHE</strong> | Jan 2024 - March 2024</p>
+        <p>Maintained company website, fixed bugs, and implemented new UI features using HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="experience-item">
+        <h3>web development  Intern</h3>
+        <p><strong>OASIS INFOBYTE</strong> | June 2023 - August 2023</p>
+        <p>Worked on front-end development using React.js, improved website performance by 20%, collaborated with cross-functional teams.</p>
+      </div>
+      <div class="experience-item">
+        <h3>Python Full-Stack Intern</h3>
+        <p><strong>Pantech Solutions</strong> | June 2022 - August 2022</p>
+        <p>Developed and maintained full-stack web applications using Django and React.js. Built RESTful APIs, improved UI responsiveness, and collaborated with the backend team to optimize database queries</p>
+      </div>
+      <!-- Add more experience items as needed -->
+    </div>
+  </div>
+</section>
+
+
+<section id="contact" class="contact">
+  <div class="container">
+    <h2>Contact Me</h2>
+    <form id="contact-form">
+      <label for="name">Name:</label><br />
+      <input type="text" id="name" name="user_name" required /><br /><br />
+
+      <label for="email">Email:</label><br />
+      <input type="email" id="email" name="user_email" required /><br /><br />
+
+      <label for="message">Message:</label><br />
+      <textarea id="message" name="message" rows="5" required></textarea><br /><br />
+
+      <button type="submit" class="btn-primary">Send Email</button>
+       <div id="form-message" style="margin-top: 15px; font-weight: bold;"></div>
+    </form>
+  </div>
+</section>
+
+
+<!-- Footer -->
+<footer class="footer">
+  <p>&copy; 2025 Chennakesavulu Gajula. All Rights Reserved.</p>
+  <div class="social-links">
+    <a href="https://github.com/chennakesavulugajula" target="_blank" aria-label="GitHub" rel="noopener noreferrer">
+      <i class="fab fa-github fa-lg"></i>
+    </a>
+    <a href="https://www.linkedin.com/in/gajula-chenna-kesavulu-7a7031237/" target="_blank" aria-label="LinkedIn" rel="noopener noreferrer">
+      <i class="fab fa-linkedin fa-lg"></i>
+    </a>
+    <a href="https://twitter.com/kesavarayalu" target="_blank" aria-label="Twitter" rel="noopener noreferrer">
+      <i class="fab fa-twitter fa-lg"></i>
+    </a>
+  <a href="mailto:chennakesavulugajula@gmail.com" aria-label="Email">
+    <i class="fas fa-envelope fa-lg"></i>
+  </div>
+</footer>
+
+<!-- Correct EmailJS SDK -->
+<script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+
+<script>
+  emailjs.init('bcBH1qINpWIO9O60K');
+</script>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
